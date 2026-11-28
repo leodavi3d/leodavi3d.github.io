@@ -300,3 +300,31 @@ footer { border-top: 1px solid #e0e0e0; text-align: center; padding: 20px; color
     max-width: none;
     border-radius: 0;
 }
+
+/* ========================================
+   PLAYER - RATO ESCAPA
+   ======================================== */
+
+.game-player.rato-escapa {
+    max-width: 100%;
+    aspect-ratio: 1750 / 800;
+}
+
+.rato-escapa .jogo-play {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("assets/rato-escapa.jpg");
+}
+
+.rato-escapa + .player-barra {
+    max-width: 100%;
+}
+
+.game-player.rato-escapa:fullscreen {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+}

@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rato Escapa | Léo Davi</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <nav class="menu">
+        <a href="../index.html#inicio">Início</a>
+        <a href="../index.html#projetos">Projetos</a>
+        <a href="../index.html#jogos">Jogos</a>
+        <a href="../index.html#aplicativos">Aplicativos</a>
+        <a href="../index.html#educacao">Educação</a>
+    </nav>
+
+    <main class="pagina-jogo">
+
+        <a href="../index.html#jogos" class="link-projeto">
+            ← Voltar para Jogos
+        </a>
+
+        <h1>Rato Escapa</h1>
+
+        <p class="subtitulo-jogo">
+            Grid-Based Puzzle | Godot / GDScript | IFRJ 2026.2
+        </p>
+
+        <!-- PLAYER DO JOGO -->
+
+        <div class="game-player rato-escapa" id="game-player">
+
+            <button class="jogo-play" id="botao-play">
+                <span class="play-icon">▶</span>
+                <span>Clique para jogar</span>
+            </button>
+
+            <iframe
+                id="jogo-frame"
+                title="Rato Escapa"
+                allow="autoplay; fullscreen"
+                allowfullscreen
+                hidden>
+            </iframe>
+
+        </div>
+
+        <div class="player-barra">
+
+            <span>Use as setas do teclado para jogar.</span>
+
+            <button id="botao-fullscreen">
+                ⛶ Tela cheia
+            </button>
+
+        </div>
+
+        <!-- SOBRE O JOGO -->
+
+        <div class="jogo-informacoes">
+
+            <h2>Sobre o jogo</h2>
+
+            <p>
+                Rato Escapa é um jogo de raciocínio e fuga,
+                desenvolvido na Godot Engine como projeto
+                acadêmico da disciplina de Programação de
+                Jogos 2D do IFRJ.
+            </p>
+
+            <p>
+                Controle um rato preso em um calabouço,
+                colete os quatro queijos, evite os obstáculos
+                e escape antes de ser capturado pelo gato.
+            </p>
+
+            <p>
+                O projeto utiliza um sistema próprio de
+                movimentação baseada em grade, com navegação
+                por coordenadas, bloqueio de obstáculos e
+                patrulhamento automático do inimigo.
+            </p>
+
+            <div class="links-jogo">
+
+                <a href="https://github.com/leodavi3d/rato-escapa"
+                   target="_blank"
+                   rel="noopener"
+                   class="link-projeto">
+                    Código-fonte ↗
+                </a>
+
+                <a href="https://github.com/leodavi3d/rato-escapa/releases/download/v1.2.0/RatoEscapa-v1.2.0-Windows.zip"
+                   class="link-projeto">
+                    Download Windows ↓
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- CONTROLES -->
+
+        <div class="jogo-informacoes">
+
+            <h2>Controles</h2>
+
+            <p><kbd>↑ ↓ ← →</kbd> Movimentação do rato</p>
+
+            <p><kbd>Enter</kbd> Iniciar a partida</p>
+
+        </div>
+
+        <!-- INSTRUCOES -->
+
+        <div class="jogo-informacoes">
+
+            <h2>Como jogar</h2>
+
+            <ol>
+                <li>Movimente o rato pelas áreas livres do calabouço.</li>
+                <li>Evite os rios, pilares e demais obstáculos.</li>
+                <li>Colete os quatro queijos para desbloquear a saída.</li>
+                <li>Desvie do gato durante seu patrulhamento.</li>
+                <li>Alcance a porta aberta para vencer.</li>
+            </ol>
+
+        </div>
+
+        <!-- FICHA TECNICA -->
+
+        <div class="jogo-informacoes">
+
+            <h2>Ficha técnica</h2>
+
+            <p><strong>Desenvolvimento:</strong> Léo Davi (@leodavi3d)</p>
+
+            <p><strong>Engine:</strong> Godot Engine 4</p>
+
+            <p><strong>Linguagem:</strong> GDScript</p>
+
+            <p><strong>Gênero:</strong> Puzzle / Grid-Based</p>
+
+            <p><strong>Plataformas:</strong> Windows e Web</p>
+
+            <p><strong>Versão:</strong> 1.2.0</p>
+
+            <p><strong>Instituição:</strong> IFRJ</p>
+
+            <p><strong>Disciplina:</strong> Programação de Jogos 2D</p>
+
+            <p><strong>Professor:</strong> André Brazil</p>
+
+            <p><strong>Período:</strong> 2026.2</p>
+
+        </div>
+
+        <p class="aviso-legal">
+            Projeto desenvolvido para fins acadêmicos,
+            educacionais e de portfólio, a partir de um
+            exercício de lógica de programação do IFRJ.
+            Os direitos sobre recursos de terceiros
+            pertencem aos seus respectivos titulares.
+        </p>
+
+    </main>
+
+    <footer>
+        Leonardo Davi · Portfólio pessoal
+    </footer>
+
+    <script>
+
+        const botaoPlay = document.getElementById("botao-play");
+        const jogoFrame = document.getElementById("jogo-frame");
+        const gamePlayer = document.getElementById("game-player");
+
+        botaoPlay.addEventListener("click", function() {
+
+            jogoFrame.src = "https://leodavi3d.github.io/rato-escapa/";
+            jogoFrame.hidden = false;
+            botaoPlay.hidden = true;
+
+            jogoFrame.focus();
+
+        });
+
+        document.getElementById("botao-fullscreen")
+            .addEventListener("click", function() {
+
+                if (gamePlayer.requestFullscreen) {
+                    gamePlayer.requestFullscreen();
+                }
+
+            });
+
+    </script>
+
+</body>
+
+</html>
