@@ -1,0 +1,2 @@
+Coloque nesta pasta sua foto, logotipos, ícones e imagens dos projetos.
+Os espaços de imagem no HTML são provisórios.

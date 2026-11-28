@@ -1,0 +1,134 @@
+/* Configurações gerais */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    background: #fff;
+    color: #353535;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+/* Cabeçalho */
+.perfil {
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 24px 28px 28px;
+    display: flex;
+    align-items: flex-start;
+    gap: 60px;
+}
+.perfil-imagens { flex: 0 0 172px; text-align: center; }
+.foto-perfil {
+    width: 172px;
+    height: 172px;
+    border: 1.5px solid #00a6c5;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: #777;
+    object-fit: cover;
+}
+.lattes { display: inline-block; margin-top: 32px; color: #17638b; font-weight: bold; font-size: 14px; }
+.perfil-texto { flex: 1; }
+.perfil-texto h1 { font-size: 40px; font-weight: 300; line-height: 1.15; margin: 0 0 12px; }
+/* Ícones das redes sociais */
+
+.redes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.rede {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    transition: transform 0.2s;
+}
+
+.rede img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.rede:hover {
+    transform: scale(1.15);
+}
+.local { font-size: 14px; margin: 12px 0 24px; }
+.perfil-texto h2 { color: #858585; font-size: 18px; font-weight: normal; margin: 0 0 8px; }
+.perfil-texto p:last-child { margin: 0; }
+/* Menu de navegação */
+.menu {
+    background: #e6fafc;
+    border-top: 1px solid #00b6cf;
+    border-bottom: 1px solid #dce9eb;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 7px 12px;
+}
+.menu a { color: #666; text-decoration: none; padding: 0 13px; }
+.menu a + a { border-left: 1px solid #888; }
+.menu a:hover, .menu a:focus-visible { color: #008ba5; text-decoration: underline; }
+/* Seções e cartões */
+.conteudo { max-width: 1200px; margin: 0 auto; padding: 44px 32px 55px; }
+section { margin-bottom: 48px; }
+section > h2 { text-transform: uppercase; font-size: 18px; font-weight: 600; margin: 0 0 36px; }
+.grade { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.cartao { border: 1px solid #dedede; min-width: 0; }
+.capa { width: 100%; aspect-ratio: 16 / 9; display: grid; place-items: center; background: #edf1f2; color: #717a7f; font-size: 14px; object-fit: cover; }
+.cartao-texto { padding: 18px 22px 24px; }
+.categoria { text-transform: uppercase; font-size: 13px; color: #707070; }
+.cartao h3, .formacao h3 { font-size: 18px; margin: 10px 0; }
+.cartao p { margin: 0; }
+.ver-projeto { display: block; text-align: right; color: #008da8; text-decoration: none; font-size: 14px; margin-bottom: 12px; }
+.ver-projeto:hover { text-decoration: underline; }
+.formacao { border: 1px solid #dedede; padding: 18px 22px; }
+.formacao h3, .formacao p { margin: 0 0 6px; }
+footer { border-top: 1px solid #e0e0e0; text-align: center; padding: 20px; color: #777; font-size: 14px; }
+/* Adaptação para telas menores */
+@media (max-width: 800px) {
+    .perfil { gap: 28px; }
+    .grade { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+    .perfil { flex-direction: column; align-items: center; text-align: center; gap: 22px; }
+    .perfil-imagens { flex-basis: auto; }
+    .perfil-texto h1 { font-size: 32px; }
+    .redes { justify-content: center; }
+    .menu a { padding: 4px 8px; font-size: 14px; }
+    .conteudo { padding: 30px 18px; }
+    .grade { grid-template-columns: 1fr; }
+    section > h2 { margin-bottom: 20px; }
+}
+
+.lattes-link {
+    display: inline-block;
+    margin-top: 18px;
+    text-decoration: none;
+}
+
+.lattes-icon {
+    width: 70px;
+    height: auto;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.lattes-icon:hover {
+    transform: scale(1.05);
+}
+
+.link-projeto {
+    color: #00a6c5;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.link-projeto:hover {
+    color: #007a94;
+    text-decoration: underline;
+}
