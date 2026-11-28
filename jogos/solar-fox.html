@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Solar Fox | Léo Davi</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <nav class="menu">
+        <a href="../index.html#inicio">Início</a>
+        <a href="../index.html#projetos">Projetos</a>
+        <a href="../index.html#jogos">Jogos</a>
+        <a href="../index.html#aplicativos">Aplicativos</a>
+        <a href="../index.html#educacao">Educação</a>
+    </nav>
+
+    <main class="pagina-jogo">
+
+        <a href="../index.html#jogos" class="link-projeto">
+            ← Voltar para Jogos
+        </a>
+
+        <h1>Solar Fox (Atari 2600)</h1>
+
+        <p class="subtitulo-jogo">
+            Unofficial Fan Remake | Python / Pygame | IFRJ 2026.2
+        </p>
+
+        <!-- PLAYER DO JOGO -->
+
+        <div class="game-player" id="game-player">
+
+            <button class="jogo-play" id="botao-play">
+                <span class="play-icon">▶</span>
+                <span>Clique para jogar</span>
+            </button>
+
+            <iframe
+                id="jogo-frame"
+                title="Solar Fox"
+                allow="autoplay; fullscreen"
+                allowfullscreen
+                hidden>
+            </iframe>
+
+        </div>
+
+        <div class="player-barra">
+
+            <span>Use as setas do teclado para jogar.</span>
+
+            <button id="botao-fullscreen">
+                ⛶ Tela cheia
+            </button>
+
+        </div>
+
+        <!-- SOBRE O JOGO -->
+
+        <div class="jogo-informacoes">
+
+            <h2>Sobre o jogo</h2>
+
+            <p>
+                Recriação não oficial do clássico Solar Fox,
+                desenvolvida em Python e Pygame como projeto
+                acadêmico da disciplina de Programação de
+                Jogos 2D do IFRJ.
+            </p>
+
+            <p>
+                Controle a nave espacial, colete todas as células
+                de energia e desvie dos disparos inimigos para
+                completar a fase.
+            </p>
+
+            <div class="links-jogo">
+
+                <a href="https://github.com/leodavi3d/solar-fox"
+                   target="_blank"
+                   rel="noopener"
+                   class="link-projeto">
+                    Código-fonte ↗
+                </a>
+
+                <a href="https://github.com/leodavi3d/solar-fox/releases/download/v1.0.0/SolarFox.exe"
+                   class="link-projeto">
+                    Download Windows ↓
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- CONTROLES -->
+
+        <div class="jogo-informacoes">
+
+            <h2>Controles</h2>
+
+            <p><kbd>↑ ↓ ← →</kbd> Movimentação da nave</p>
+
+            <p><kbd>Enter</kbd> Iniciar ou reiniciar</p>
+
+        </div>
+
+        <!-- FICHA TECNICA -->
+
+        <div class="jogo-informacoes">
+
+            <h2>Ficha técnica</h2>
+
+            <p><strong>Desenvolvimento:</strong> Léo Davi (@leodavi3d)</p>
+
+            <p><strong>Tecnologia:</strong> Python / Pygame</p>
+
+            <p><strong>Plataformas:</strong> Windows e Web</p>
+
+            <p><strong>Instituição:</strong> IFRJ</p>
+
+            <p><strong>Disciplina:</strong> Programação de Jogos 2D</p>
+
+            <p><strong>Período:</strong> 2026.2</p>
+
+        </div>
+
+        <p class="aviso-legal">
+            Projeto acadêmico, independente, não oficial e sem
+            finalidade comercial. Os direitos sobre o jogo original
+            pertencem aos seus respectivos titulares.
+        </p>
+
+    </main>
+
+    <footer>
+        Leonardo Davi · Portfólio pessoal
+    </footer>
+
+    <script>
+
+        const botaoPlay = document.getElementById("botao-play");
+        const jogoFrame = document.getElementById("jogo-frame");
+        const gamePlayer = document.getElementById("game-player");
+
+        botaoPlay.addEventListener("click", function() {
+
+            jogoFrame.src = "https://leodavi3d.github.io/solar-fox/";
+            jogoFrame.hidden = false;
+            botaoPlay.hidden = true;
+
+            jogoFrame.focus();
+
+        });
+
+        document.getElementById("botao-fullscreen")
+            .addEventListener("click", function() {
+
+                if (gamePlayer.requestFullscreen) {
+                    gamePlayer.requestFullscreen();
+                }
+
+            });
+
+    </script>
+
+</body>
+
+</html>
