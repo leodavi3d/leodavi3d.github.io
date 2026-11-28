@@ -1,6 +1,9 @@
 /* Configurações gerais */
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
 body {
     margin: 0;
     background: #fff;
@@ -61,6 +64,10 @@ body {
 .perfil-texto p:last-child { margin: 0; }
 /* Menu de navegação */
 .menu {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
     background: #e6fafc;
     border-top: 1px solid #00b6cf;
     border-bottom: 1px solid #dce9eb;
@@ -68,6 +75,7 @@ body {
     flex-wrap: wrap;
     justify-content: center;
     padding: 7px 12px;
+    
 }
 .menu a { color: #666; text-decoration: none; padding: 0 13px; }
 .menu a + a { border-left: 1px solid #888; }
@@ -368,4 +376,176 @@ footer { border-top: 1px solid #e0e0e0; text-align: center; padding: 20px; color
             rgba(0, 0, 0, 0.55)
         ),
         url("assets/horda.jpg");
+}
+
+/* ========================================
+   SELETOR DE TEMA - LIGHT / DARK
+   ======================================== */
+
+.seletor-tema {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 24px;
+}
+
+.seletor-tema button {
+    display: grid;
+    place-items: center;
+
+    width: 34px;
+    height: 34px;
+
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+
+    color: #777;
+    font-size: 24px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition: background 0.2s, color 0.2s;
+}
+
+.seletor-tema button:hover {
+    color: #00a6c5;
+}
+
+.seletor-tema button[aria-pressed="true"] {
+    background: #e6fafc;
+    color: #008da8;
+    border-color: #dce9eb;
+}
+
+
+/* ========================================
+   DARK MODE
+   ======================================== */
+
+html[data-tema="dark"] {
+    color-scheme: dark;
+}
+
+html[data-tema="dark"] body {
+    background: #141619;
+    color: #e0e2e5;
+}
+
+/* Cabecalho */
+
+html[data-tema="dark"] .perfil-texto h2,
+html[data-tema="dark"] .local {
+    color: #a9afb6;
+}
+
+/* Menu */
+
+html[data-tema="dark"] .menu {
+    background: #192b30;
+    border-top-color: #00a6c5;
+    border-bottom-color: #304349;
+}
+
+html[data-tema="dark"] .menu a {
+    color: #c3d4d9;
+}
+
+html[data-tema="dark"] .menu a + a {
+    border-left-color: #46535a;
+}
+
+html[data-tema="dark"] .menu a:hover,
+html[data-tema="dark"] .menu a:focus-visible {
+    color: #54d5ee;
+}
+
+/* Cartoes e secoes */
+
+html[data-tema="dark"] .cartao,
+html[data-tema="dark"] .formacao {
+    background: #202328;
+    border-color: #363a40;
+}
+
+html[data-tema="dark"] .capa {
+    background: #282c31;
+    color: #a9afb6;
+}
+
+html[data-tema="dark"] .categoria {
+    color: #a9afb6;
+}
+
+/* Links */
+
+html[data-tema="dark"] .link-projeto,
+html[data-tema="dark"] .ver-projeto,
+html[data-tema="dark"] .lattes {
+    color: #54d5ee;
+}
+
+html[data-tema="dark"] .link-projeto:hover,
+html[data-tema="dark"] .ver-projeto:hover {
+    color: #9de8f7;
+}
+
+/* Paginas individuais dos jogos */
+
+html[data-tema="dark"] .subtitulo-jogo,
+html[data-tema="dark"] .player-barra,
+html[data-tema="dark"] .player-barra button {
+    color: #a9afb6;
+}
+
+html[data-tema="dark"] .player-barra button:hover {
+    color: #54d5ee;
+}
+
+html[data-tema="dark"] .jogo-informacoes {
+    border-top-color: #363a40;
+}
+
+html[data-tema="dark"] .pagina-jogo kbd {
+    background: #282c31;
+    border-color: #454a51;
+    color: #e0e2e5;
+}
+
+html[data-tema="dark"] .aviso-legal {
+    border-top-color: #363a40;
+    color: #969ca3;
+}
+
+/* Rodape */
+
+html[data-tema="dark"] footer {
+    border-top-color: #363a40;
+    color: #a9afb6;
+}
+
+/* Botoes de tema */
+
+html[data-tema="dark"] .seletor-tema button {
+    color: #a9afb6;
+}
+
+html[data-tema="dark"] .seletor-tema button:hover {
+    color: #54d5ee;
+}
+
+html[data-tema="dark"] .seletor-tema button[aria-pressed="true"] {
+    background: #26383e;
+    border-color: #36505a;
+    color: #54d5ee;
+}
+
+/* Dispositivos moveis */
+
+@media (max-width: 540px) {
+    .seletor-tema {
+        padding: 8px 12px;
+    }
 }
