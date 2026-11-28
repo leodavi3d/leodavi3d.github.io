@@ -2,11 +2,11 @@
 let temaSalvo = "dark";
 
 try {
-    temaSalvo = localStorage.getItem("tema") === "dark"
-        ? "dark"
-        : "light";
+    temaSalvo = localStorage.getItem("tema") === "light"
+        ? "light"
+        : "dark";
 } catch (erro) {
-    // Mantém o tema claro se o armazenamento estiver indisponível
+    // Mantém o tema escuro como padrão
 }
 
 document.documentElement.dataset.tema = temaSalvo;
