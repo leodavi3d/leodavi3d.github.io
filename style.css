@@ -549,3 +549,160 @@ html[data-tema="dark"] .seletor-tema button[aria-pressed="true"] {
         padding: 8px 12px;
     }
 }
+
+
+/* ========================================
+   TRABALHOS ACADEMICOS
+   ======================================== */
+
+.titulo-academico {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 32px 0 22px;
+}
+
+.lista-academica {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.trabalho-academico {
+    padding: 24px;
+}
+
+.trabalho-academico h3 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 16px 0 20px;
+}
+
+.trabalho-academico > p {
+    margin-bottom: 16px;
+}
+
+
+/* GALERIA DE IMAGENS */
+
+.galeria-academica {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.galeria-academica figure {
+    margin: 0;
+    min-width: 0;
+}
+
+.galeria-academica img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.galeria-academica figcaption {
+    font-size: 14px;
+    text-align: center;
+    color: #707070;
+    margin-top: 10px;
+}
+
+
+/* INFORMACOES ACADEMICAS */
+
+.dados-academicos {
+    margin: 20px 0;
+}
+
+.dados-academicos p {
+    margin: 0 0 5px;
+}
+
+.conteudo-academico {
+    color: #707070;
+    margin-top: 20px;
+}
+
+
+/* BOTAO PDF */
+
+.botao-pdf {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    margin-top: 4px;
+    padding: 14px 16px;
+
+    border: 1px solid #008da8;
+    border-radius: 6px;
+
+    background: transparent;
+    color: #008da8;
+
+    text-decoration: none;
+    font-size: 15px;
+
+    transition: background 0.2s, color 0.2s;
+}
+
+.botao-pdf:hover {
+    background: #008da8;
+    color: #ffffff;
+}
+
+
+/* DARK MODE */
+
+html[data-tema="dark"] .galeria-academica figcaption,
+html[data-tema="dark"] .conteudo-academico {
+    color: #a9afb6;
+}
+
+html[data-tema="dark"] .botao-pdf {
+    border-color: #54d5ee;
+    color: #54d5ee;
+}
+
+html[data-tema="dark"] .botao-pdf:hover {
+    background: #54d5ee;
+    color: #141619;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 540px) {
+
+    .trabalho-academico {
+        padding: 18px;
+    }
+
+    .trabalho-academico h3 {
+        font-size: 18px;
+    }
+
+    .galeria-academica {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .galeria-academica img {
+        border-radius: 10px;
+    }
+
+    .galeria-academica figcaption {
+        font-size: 13px;
+    }
+
+    .botao-pdf {
+        display: flex;
+        width: 100%;
+    }
+
+}
