@@ -706,3 +706,154 @@ html[data-tema="dark"] .botao-pdf:hover {
     }
 
 }
+
+
+/* ========================================
+   VISUALIZADOR DE TRABALHOS ACADEMICOS
+   ======================================== */
+
+.pagina-pdf {
+    max-width: 1100px;
+}
+
+.visualizador-pdf {
+    border: 1px solid #dedede;
+    border-radius: 6px;
+    overflow: hidden;
+    margin: 24px 0;
+}
+
+
+/* BARRA SUPERIOR */
+
+.pdf-barra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    padding: 14px 18px;
+
+    background: #f5f5f5;
+    border-bottom: 1px solid #dedede;
+
+    font-size: 14px;
+}
+
+
+/* DOCUMENTO */
+
+.pdf-documento {
+    display: flex;
+    justify-content: center;
+    background: #e4e6e8;
+    padding: 24px;
+}
+
+#pdf-canvas {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+
+/* CONTROLES DE NAVEGACAO */
+
+.pdf-controles {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    padding: 16px;
+
+    background: #f5f5f5;
+    border-top: 1px solid #dedede;
+
+    font-size: 14px;
+}
+
+.pdf-controles button {
+    padding: 8px 12px;
+
+    background: transparent;
+    border: 1px solid #008da8;
+    border-radius: 5px;
+
+    color: #008da8;
+    cursor: pointer;
+}
+
+.pdf-controles button:hover:not(:disabled) {
+    background: #008da8;
+    color: #ffffff;
+}
+
+.pdf-controles button:disabled {
+    opacity: 0.35;
+    cursor: default;
+}
+
+.voltar-academico {
+    display: inline-block;
+    margin-top: 12px;
+}
+
+
+/* DARK MODE */
+
+html[data-tema="dark"] .visualizador-pdf {
+    border-color: #363a40;
+}
+
+html[data-tema="dark"] .pdf-barra,
+html[data-tema="dark"] .pdf-controles {
+    background: #202328;
+    border-color: #363a40;
+}
+
+html[data-tema="dark"] .pdf-documento {
+    background: #30343a;
+}
+
+html[data-tema="dark"] .pdf-controles button {
+    border-color: #54d5ee;
+    color: #54d5ee;
+}
+
+html[data-tema="dark"] .pdf-controles button:hover:not(:disabled) {
+    background: #54d5ee;
+    color: #141619;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 540px) {
+
+    .pdf-documento {
+        padding: 6px;
+    }
+
+    .pdf-barra {
+        padding: 12px;
+    }
+
+    .pdf-controles {
+        gap: 8px;
+        padding: 12px 6px;
+        font-size: 12px;
+    }
+
+    .pdf-controles button {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+}
