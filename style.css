@@ -857,3 +857,16 @@ html[data-tema="dark"] .pdf-controles button:hover:not(:disabled) {
     }
 
 }
+
+/* ========================================
+   PLAYER - LENHADOR
+   ======================================== */
+
+.lenhador .jogo-play {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("assets/lenhador.jpg");
+}
