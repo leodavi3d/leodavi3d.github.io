@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Jornada do Bêbum | Léo Davi</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <script src="../tema.js"></script>
+</head>
+
+<body>
+
+    <nav class="menu">
+        <a href="../index.html#inicio">Início</a>
+        <a href="../index.html#modelagem-3d">Modelagem 3D</a>
+        <a href="../index.html#jogos">Jogos</a>
+        <a href="../index.html#aplicativos">Aplicativos</a>
+        <a href="../index.html#educacao">Educação</a>
+    </nav>
+
+    <main class="pagina-jogo">
+
+        <a href="../index.html#jogos" class="link-projeto">
+            ← Voltar para Jogos
+        </a>
+
+        <h1>A Jornada do Bêbum</h1>
+
+        <p class="subtitulo-jogo">
+            Interactive Fiction | Twine / Harlowe
+        </p>
+
+        <!-- PLAYER -->
+        <div class="game-player jornada-do-bebum" id="game-player">
+
+            <button
+                class="jogo-play"
+                id="botao-play"
+                type="button">
+
+                <span class="play-icon">▶</span>
+                <span>Clique para jogar</span>
+
+            </button>
+
+            <iframe
+                id="jogo-frame"
+                title="A Jornada do Bêbum"
+                allowfullscreen
+                hidden>
+            </iframe>
+
+        </div>
+
+        <div class="player-barra">
+
+            <span>Escolha os caminhos para avançar na história.</span>
+
+            <button id="botao-fullscreen" type="button">
+                ⛶ Tela cheia
+            </button>
+
+        </div>
+
+        <!-- SOBRE -->
+        <div class="jogo-informacoes">
+
+            <h2>Sobre o jogo</h2>
+
+            <p>
+                A Jornada do Bêbum é uma aventura narrativa de
+                fantasia e humor ácido, desenvolvida no Twine.
+            </p>
+
+            <p>
+                O jogador acompanha Dionísio, um antigo guerreiro
+                que percorre florestas, estradas e mercados
+                em busca de relíquias e moedas.
+            </p>
+
+            <p>
+                Suas decisões determinam os caminhos da história,
+                os personagens encontrados, os itens adquiridos
+                e as consequências de cada escolha.
+            </p>
+
+        </div>
+
+        <!-- COMO JOGAR -->
+        <div class="jogo-informacoes">
+
+            <h2>Como jogar</h2>
+
+            <p>
+                Clique nas opções apresentadas ao longo da narrativa
+                para escolher o próximo acontecimento.
+            </p>
+
+            <p>
+                Algumas decisões modificam o estado do personagem
+                e influenciam as possibilidades disponíveis
+                nos capítulos seguintes.
+            </p>
+
+            <p>
+                <a href="jornada-do-bebum/index.html"
+                   target="_blank"
+                   rel="noopener"
+                   class="link-projeto">
+                    Abrir história em nova aba ↗
+                </a>
+            </p>
+
+        </div>
+
+        <!-- DESENVOLVIMENTO -->
+        <div class="jogo-informacoes">
+
+            <h2>Desenvolvimento</h2>
+
+            <p>
+                Projeto de ficção interativa desenvolvido com
+                Twine e o formato de história Harlowe.
+            </p>
+
+            <p>
+                A implementação explora narrativa não linear,
+                passagens interligadas, escolhas do jogador,
+                variáveis e condições que modificam o
+                desenvolvimento da aventura.
+            </p>
+
+        </div>
+
+        <!-- FICHA TECNICA -->
+        <div class="jogo-informacoes">
+
+            <h2>Ficha técnica</h2>
+
+            <p><strong>Desenvolvimento:</strong> Léo Davi (@leodavi3d)</p>
+            <p><strong>Ferramenta:</strong> Twine 2</p>
+            <p><strong>Formato:</strong> Harlowe 3</p>
+            <p><strong>Gênero:</strong> Ficção interativa / Aventura</p>
+            <p><strong>Plataforma:</strong> Web</p>
+            <p><strong>Estado:</strong> Protótipo jogável</p>
+
+        </div>
+
+    </main>
+
+    <footer>
+        Leonardo Davi · Portfólio pessoal
+    </footer>
+
+    <script>
+
+        const botaoPlay = document.getElementById("botao-play");
+        const jogoFrame = document.getElementById("jogo-frame");
+        const gamePlayer = document.getElementById("game-player");
+
+        botaoPlay.addEventListener("click", function() {
+
+            jogoFrame.src = "jornada-do-bebum/index.html";
+            jogoFrame.hidden = false;
+            botaoPlay.hidden = true;
+
+            jogoFrame.focus();
+
+        });
+
+        document.getElementById("botao-fullscreen")
+            .addEventListener("click", function() {
+
+                if (gamePlayer.requestFullscreen) {
+                    gamePlayer.requestFullscreen();
+                }
+
+            });
+
+    </script>
+
+</body>
+</html>

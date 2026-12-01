@@ -870,3 +870,22 @@ html[data-tema="dark"] .pdf-controles button:hover:not(:disabled) {
         ),
         url("assets/lenhador.jpg");
 }
+
+
+/* ========================================
+   PLAYER - JORNADA DO BEBUM
+   ======================================== */
+
+.jornada-do-bebum .jogo-play {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("assets/jornada-do-bebum.jpg");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
